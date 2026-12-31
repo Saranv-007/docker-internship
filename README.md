@@ -1,4 +1,5 @@
 [![Flask CI Pipeline](https://github.com/Saranv-007/docker-internship/actions/workflows/ci.yml/badge.svg)](https://github.com/Saranv007/docker-internship/actions/workflows/ci.yml)# Containerise an App with Docker
+# Containerise an App with Docker
 
 ## Project Description
 A Python Flask web application containerised
@@ -23,6 +24,12 @@ docker compose up --build -d
 
 docker compose down
 ## Screenshots
+
+### Running Flask Application
+![Running App](running-app.png)
+
+### Docker Containers
+![Docker PS Output](docker-ps.png)
 ## CI/CD Pipeline – GitHub Actions
 
 ### Workflow Status
@@ -43,3 +50,5 @@ A test was intentionally changed to produce a failure.
 ### Passing Workflow
 The test was corrected and the workflow passed successfully.
 ![Passing Run](passing-run.png)
+
+
