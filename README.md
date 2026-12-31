@@ -22,6 +22,7 @@ docker compose up --build -d
 ## Stop the Application
 
 docker compose down
+## Screenshots
 ## CI/CD Pipeline – GitHub Actions
 
 ### Workflow Status
