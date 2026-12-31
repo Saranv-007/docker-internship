@@ -37,7 +37,7 @@ The GitHub Actions badge shows whether the pipeline passes or fails.
 
 ### Failed Workflow
 A test was intentionally changed to produce a failure.
-![Failed Run](failed-run.png)
+![Failed Run](failed-run-png)
 
 ### Passing Workflow
 The test was corrected and the workflow passed successfully.
