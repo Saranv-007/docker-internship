@@ -22,7 +22,6 @@ docker compose up --build -d
 ## Stop the Application
 
 docker compose down
-## Screenshots
 ## CI/CD Pipeline – GitHub Actions
 
 ### Workflow Status
@@ -43,8 +42,3 @@ A test was intentionally changed to produce a failure.
 ### Passing Workflow
 The test was corrected and the workflow passed successfully.
 ![Passing Run](passing-run.png)
-### Running Flask Application
-![Running App](running-app.png)
-
-### Docker Containers
-![Docker PS Output](docker-ps.png)
